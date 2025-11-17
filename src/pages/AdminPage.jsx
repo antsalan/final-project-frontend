@@ -25,7 +25,7 @@ const AdminPage = () => {
 				{/* Admin Dashboard Iframe Container */}
 				<div className="flex-1 overflow-hidden">
 					<iframe
-						src="https://admin-dashboard-1-xt3b.onrender.com/"
+						src="https://admin-dashboard-2-nz34.onrender.com/"
 						className="w-full h-full border-none"
 						title="Admin Dashboard"
 						allow="fullscreen"
